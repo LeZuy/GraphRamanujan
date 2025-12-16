@@ -1,0 +1,25 @@
+{
+  "config": {
+    "total_graphs": 10000,
+    "n_range": [
+      15,
+      50
+    ],
+    "d_range": [
+      3,
+      8
+    ],
+    "quality_threshold": 0.85,
+    "random_seed": 42
+  },
+  "size": 8963,
+  "n_range": [
+    15,
+    50
+  ],
+  "d_range": [
+    3,
+    8
+  ],
+  "mean_quality": 1.6373858206192222
+}
